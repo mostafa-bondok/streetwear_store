@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Streetwear for men, women and kids. Hoodies, jackets, pants and more.">
+  <meta name="theme-color" content="#5c0606">
+  <title>Streetwear Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero__inner">
+        <div>
+          <span class="hero__kicker">New season is in</span>
+          <h1>Wear it<br>your way</h1>
+          <p>Hoodies, jackets, cargos and everyday basics for men, women and kids. Pick your size, add to your bag and order on WhatsApp.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" href="#trend">Shop trending</a>
+            <a class="btn btn--ghost" href="#sale">See the sale</a>
+          </div>
+        </div>
+        <div class="hero__art"><img data-art="jacket:7a1520" alt="Burgundy bomber jacket" width="380" height="456"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head"><h2 class="section__title">Shop by collection</h2></div>
+        <div class="tiles">
+          <a class="tile tile--men" href="men.html"><img data-art="hoodie:5c0606" alt="" width="220" height="264"><h3>Men</h3><span>Hoodies, jackets, pants</span></a>
+          <a class="tile tile--women" href="women.html"><img data-art="dress:7a1520" alt="" width="220" height="264"><h3>Women</h3><span>Tops, dresses, jackets</span></a>
+          <a class="tile tile--kids" href="kids.html"><img data-art="tshirt:1f2a44" alt="" width="220" height="264"><h3>Kids</h3><span>T-shirts, jackets, pants</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="trend">
+      <div class="wrap">
+        <div class="section__head">
+          <div><h2 class="section__title">Trending now</h2><p class="section__sub">What everyone is picking this week.</p></div>
+          <a class="link-more" href="men.html">Shop all</a>
+        </div>
+        <div class="grid" id="trend-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sale">
+      <div class="wrap">
+        <div class="section__head">
+          <div><h2 class="section__title">Sale</h2><p class="section__sub">Prices already cut. Sizes go fast.</p></div>
+        </div>
+        <div class="grid" id="sale-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--tint">
+      <div class="wrap">
+        <div class="section__head"><h2 class="section__title">Why choose us?</h2></div>
+        <div class="why">
+          <div class="why__item"><div class="why__icon"><i class="fa-solid fa-medal"></i></div><h3>Quality You Can Trust</h3></div>
+          <div class="why__item"><div class="why__icon"><i class="fa-solid fa-bolt"></i></div><h3>Style That Speaks</h3></div>
+          <div class="why__item"><div class="why__icon"><i class="fa-solid fa-face-smile"></i></div><h3>Look Good, Feel Good</h3></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="shop.js"></script>
+</body>
+</html>
